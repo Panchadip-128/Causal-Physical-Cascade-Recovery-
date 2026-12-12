@@ -1,0 +1,19 @@
+{
+  "dataset_name": "AI4I 2020 Predictive Maintenance Dataset (UCI ML Repository)",
+  "doi": "10.24432/C5HS5C",
+  "license": "CC BY 4.0",
+  "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00601/ai4i2020.csv",
+  "local_path": "D:\\Copyrights\\PT-DEC\\data\\raw\\ai4i2020.csv",
+  "sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "recorded_at": "2026-12-12T21:12:32",
+  "total_rows": 10000,
+  "total_failures": 339,
+  "failure_breakdown": {
+    "TWF": 46,
+    "HDF": 115,
+    "PWF": 95,
+    "OSF": 98,
+    "RNF": 19
+  },
+  "governance_boundary": "Real sensor telemetry and failure modes come strictly from UCI AI4I 2020. Multi-machine plant topology, buffer conservation dynamics, and counterfactual action outcomes are evaluated in the documented CPCR connected-factory simulator."
+}

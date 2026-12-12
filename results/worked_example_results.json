@@ -1,0 +1,181 @@
+{
+  "exact_section10": {
+    "t_cross_median_min": 14.0,
+    "t_cross_pessimistic_min": 11.0,
+    "propagation_path": [
+      "M2",
+      "B1",
+      "M1"
+    ],
+    "cut_elements": [
+      {
+        "source": "M2",
+        "target": "B1",
+        "edge_id": "E_B1_M2_backpressure",
+        "cost": 12.0
+      }
+    ],
+    "ranked_admissible": [
+      {
+        "rank": 1,
+        "action_id": "ACT_SLOW_M1",
+        "name": "Slow M1 from 10 to 8 units/min",
+        "structure_derived": true,
+        "latest_start_min": 4.5,
+        "status": "Open",
+        "immediate_feasible": true,
+        "hard_violation_prob": 0.047,
+        "peak_b1_occupancy": 37.49,
+        "recoverable": true,
+        "adverse_results": [
+          {
+            "scenario_id": "ADV_SLOW_HALF_EFFECT",
+            "t_detect_min": 5.5,
+            "fallback_action_id": "ACT_HOLD_M1",
+            "fallback_latest_start_min": 11.55,
+            "recoverable": true,
+            "reason": "Recoverable via ACT_HOLD_M1: detected at 5.50 min <= fallback deadline 11.55 min (margin +6.05 min)"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "action_id": "ACT_HOLD_M1",
+        "name": "Controlled hold of M1 (<= 2.0 min) + staged restart at 8 u/min",
+        "structure_derived": true,
+        "latest_start_min": 7.3,
+        "status": "Open",
+        "immediate_feasible": true,
+        "hard_violation_prob": 0.0,
+        "peak_b1_occupancy": 16.31,
+        "recoverable": true,
+        "adverse_results": []
+      }
+    ],
+    "rejected_candidates": [
+      {
+        "action_id": "ACT_ALT_ROUTE_C2",
+        "name": "Alternate route: divert 2.6 u/min of M1 to M3 via C2",
+        "latest_start_min": 0.0,
+        "immediate_feasible": true,
+        "recoverable": false,
+        "peak_m3_rate": 7.8,
+        "peak_c2_flow": 2.6,
+        "peak_air_util": 82.04,
+        "rejection_reasons": [
+          "NON-RECOVERABLE in 'ADV_C2_DELAYED_STAB': shortfall detected at 10.00 min > fallback (ACT_HOLD_M1) deadline 7.30 min (missed by 2.70 min)"
+        ]
+      }
+    ],
+    "compound_plans": [
+      {
+        "plan_id": "PLAN_ACT_HOLD_M1_THEN_ACT_SLOW_M1",
+        "coupled_feasible": false,
+        "step_latest_starts": {
+          "ACT_HOLD_M1": 7.3,
+          "ACT_SLOW_M1": Infinity
+        },
+        "reason": "Combined sequence violates hard constraints (P_viol=0.340)"
+      },
+      {
+        "plan_id": "PLAN_ACT_SLOW_M1_THEN_ACT_ALT_ROUTE_C2",
+        "coupled_feasible": false,
+        "step_latest_starts": {
+          "ACT_SLOW_M1": 4.5,
+          "ACT_ALT_ROUTE_C2": Infinity
+        },
+        "reason": "Combined sequence violates hard constraints (P_viol=0.999)"
+      }
+    ]
+  },
+  "stochastic_mc": {
+    "t_cross_median_min": 14.0,
+    "t_cross_pessimistic_min": 11.0,
+    "propagation_path": [
+      "M2",
+      "B1",
+      "M1"
+    ],
+    "cut_elements": [
+      {
+        "source": "M2",
+        "target": "B1",
+        "edge_id": "E_B1_M2_backpressure",
+        "cost": 12.0
+      }
+    ],
+    "ranked_admissible": [
+      {
+        "rank": 1,
+        "action_id": "ACT_SLOW_M1",
+        "name": "Slow M1 from 10 to 8 units/min",
+        "structure_derived": true,
+        "latest_start_min": 4.445,
+        "status": "Open",
+        "immediate_feasible": true,
+        "hard_violation_prob": 0.0445,
+        "peak_b1_occupancy": 38.31,
+        "recoverable": true,
+        "adverse_results": [
+          {
+            "scenario_id": "ADV_SLOW_HALF_EFFECT",
+            "t_detect_min": 5.5,
+            "fallback_action_id": "ACT_HOLD_M1",
+            "fallback_latest_start_min": 11.41,
+            "recoverable": true,
+            "reason": "Recoverable via ACT_HOLD_M1: detected at 5.50 min <= fallback deadline 11.41 min (margin +5.91 min)"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "action_id": "ACT_HOLD_M1",
+        "name": "Controlled hold of M1 (<= 2.0 min) + staged restart at 8 u/min",
+        "structure_derived": true,
+        "latest_start_min": 7.326,
+        "status": "Open",
+        "immediate_feasible": true,
+        "hard_violation_prob": 0.0,
+        "peak_b1_occupancy": 17.78,
+        "recoverable": true,
+        "adverse_results": []
+      }
+    ],
+    "rejected_candidates": [
+      {
+        "action_id": "ACT_ALT_ROUTE_C2",
+        "name": "Alternate route: divert 2.6 u/min of M1 to M3 via C2",
+        "latest_start_min": -0.144,
+        "immediate_feasible": true,
+        "recoverable": false,
+        "peak_m3_rate": 7.8,
+        "peak_c2_flow": 2.6,
+        "peak_air_util": 81.93,
+        "rejection_reasons": [
+          "Intervention window expired or indeterminate (latest_start=-0.14 min)",
+          "NON-RECOVERABLE in 'ADV_C2_DELAYED_STAB': shortfall detected at 10.00 min > fallback (ACT_HOLD_M1) deadline 7.29 min (missed by 2.71 min)"
+        ]
+      }
+    ],
+    "compound_plans": [
+      {
+        "plan_id": "PLAN_ACT_HOLD_M1_THEN_ACT_SLOW_M1",
+        "coupled_feasible": false,
+        "step_latest_starts": {
+          "ACT_HOLD_M1": 7.34,
+          "ACT_SLOW_M1": Infinity
+        },
+        "reason": "Combined sequence violates hard constraints (P_viol=0.304)"
+      },
+      {
+        "plan_id": "PLAN_ACT_SLOW_M1_THEN_ACT_ALT_ROUTE_C2",
+        "coupled_feasible": false,
+        "step_latest_starts": {
+          "ACT_SLOW_M1": 4.49,
+          "ACT_ALT_ROUTE_C2": Infinity
+        },
+        "reason": "Combined sequence violates hard constraints (P_viol=0.999)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "cmapss_metrics": {
+    "dataset_name": "NASA PCoE C-MAPSS FD001 Turbofan Run-to-Failure",
+    "train_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test_sha256": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "train_engines": 80,
+    "calibration_engines": 20,
+    "test_engines": 100,
+    "test_rul_rmse_cycles": 17.63,
+    "test_rul_mae_cycles": 12.63,
+    "test_rate_mae_upm": 0.2102,
+    "conformal_test_coverage": {
+      "0.05": {
+        "target_coverage": 0.95,
+        "empirical_test_coverage": 0.96,
+        "conformal_half_width_upm": 0.824
+      },
+      "0.1": {
+        "target_coverage": 0.9,
+        "empirical_test_coverage": 0.89,
+        "conformal_half_width_upm": 0.471
+      },
+      "0.2": {
+        "target_coverage": 0.8,
+        "empirical_test_coverage": 0.68,
+        "conformal_half_width_upm": 0.1249
+      }
+    }
+  },
+  "sota_comparison": {
+    "S1_Reactive_SCADA": {
+      "label": "Reactive SCADA/PLC Interlock (90% Trip)",
+      "n_episodes": 100,
+      "hard_violations": 64,
+      "hard_violation_rate": 0.64,
+      "viol_ci95": [
+        0.5424,
+        0.7273
+      ],
+      "ai4i_violations_of_50": 39,
+      "cmapss_violations_of_50": 25,
+      "dead_ends": 64,
+      "dead_end_rate": 0.64,
+      "dead_ci95": [
+        0.5424,
+        0.7273
+      ],
+      "mean_tp_loss": 8.56,
+      "mean_latency_ms": 0.0,
+      "survival_10_faults_empirical": 0.0,
+      "survival_10_faults_conservative": 0.0,
+      "p_value_vs_cpcr": 2.3279698985034702e-26
+    },
+    "S2_Static_Fault_Graph": {
+      "label": "Static Fault Graph (PARC/Novity Style)",
+      "n_episodes": 100,
+      "hard_violations": 100,
+      "hard_violation_rate": 1.0,
+      "viol_ci95": [
+        0.963,
+        1.0
+      ],
+      "ai4i_violations_of_50": 50,
+      "cmapss_violations_of_50": 50,
+      "dead_ends": 56,
+      "dead_end_rate": 0.56,
+      "dead_ci95": [
+        0.4623,
+        0.6533
+      ],
+      "mean_tp_loss": 6.0,
+      "mean_latency_ms": 0.0,
+      "survival_10_faults_empirical": 0.0,
+      "survival_10_faults_conservative": 0.0,
+      "p_value_vs_cpcr": 2.208760693199503e-59
+    },
+    "S3_Cascade_Point_Est": {
+      "label": "Cascade + Point-Est (IBM-Style + Mean)",
+      "n_episodes": 100,
+      "hard_violations": 52,
+      "hard_violation_rate": 0.52,
+      "viol_ci95": [
+        0.4232,
+        0.6154
+      ],
+      "ai4i_violations_of_50": 27,
+      "cmapss_violations_of_50": 25,
+      "dead_ends": 35,
+      "dead_end_rate": 0.35,
+      "dead_ci95": [
+        0.2636,
+        0.4475
+      ],
+      "mean_tp_loss": 5.64,
+      "mean_latency_ms": 58.8,
+      "survival_10_faults_empirical": 0.0006,
+      "survival_10_faults_conservative": 0.0006,
+      "p_value_vs_cpcr": 4.87362495790538e-20
+    },
+    "S4_Det_Digital_Twin": {
+      "label": "Deterministic Digital Twin / N-1 (G05B)",
+      "n_episodes": 100,
+      "hard_violations": 37,
+      "hard_violation_rate": 0.37,
+      "viol_ci95": [
+        0.2818,
+        0.4678
+      ],
+      "ai4i_violations_of_50": 21,
+      "cmapss_violations_of_50": 16,
+      "dead_ends": 35,
+      "dead_end_rate": 0.35,
+      "dead_ci95": [
+        0.2636,
+        0.4475
+      ],
+      "mean_tp_loss": 5.12,
+      "mean_latency_ms": 59.2,
+      "survival_10_faults_empirical": 0.0098,
+      "survival_10_faults_conservative": 0.0098,
+      "p_value_vs_cpcr": 2.392725194914819e-13
+    },
+    "S5_RTA_Shielding": {
+      "label": "Runtime Assurance (RTA Shielding)",
+      "n_episodes": 100,
+      "hard_violations": 31,
+      "hard_violation_rate": 0.31,
+      "viol_ci95": [
+        0.2278,
+        0.4063
+      ],
+      "ai4i_violations_of_50": 17,
+      "cmapss_violations_of_50": 14,
+      "dead_ends": 29,
+      "dead_end_rate": 0.29,
+      "dead_ci95": [
+        0.2101,
+        0.3854
+      ],
+      "mean_tp_loss": 4.76,
+      "mean_latency_ms": 60.8,
+      "survival_10_faults_empirical": 0.0245,
+      "survival_10_faults_conservative": 0.0245,
+      "p_value_vs_cpcr": 5.90433632718303e-11
+    },
+    "S6_Full_CPCR_Ours": {
+      "label": "Full CPCR System (Ours, Elements 1-7)",
+      "n_episodes": 100,
+      "hard_violations": 0,
+      "hard_violation_rate": 0.0,
+      "viol_ci95": [
+        0.0,
+        0.037
+      ],
+      "ai4i_violations_of_50": 0,
+      "cmapss_violations_of_50": 0,
+      "dead_ends": 0,
+      "dead_end_rate": 0.0,
+      "dead_ci95": [
+        0.0,
+        0.037
+      ],
+      "mean_tp_loss": 5.35,
+      "mean_latency_ms": 119.2,
+      "survival_10_faults_empirical": 1.0,
+      "survival_10_faults_conservative": 0.9516,
+      "p_value_vs_cpcr": 1.0
+    }
+  }
+}

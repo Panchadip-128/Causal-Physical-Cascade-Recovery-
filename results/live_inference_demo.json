@@ -1,0 +1,106 @@
+[
+  {
+    "udi": 8200,
+    "product_id": "L55379",
+    "true_fault_mode": "TWF",
+    "ml_inference": {
+      "fault_probability": 0.0187,
+      "abnormal_detected": false,
+      "inferred_rate_mean_upm": 8.5021,
+      "inferred_rate_std_upm": 0.302,
+      "conformal_lower_bound_upm": 8.2788,
+      "conformal_half_width_upm": 0.2233
+    },
+    "ml_latency_ms": 14.44,
+    "cpcr_decision": "NORMAL_OPERATION"
+  },
+  {
+    "udi": 4597,
+    "product_id": "L51776",
+    "true_fault_mode": "HDF",
+    "ml_inference": {
+      "fault_probability": 0.9746,
+      "abnormal_detected": true,
+      "inferred_rate_mean_upm": 7.981,
+      "inferred_rate_std_upm": 0.3447,
+      "conformal_lower_bound_upm": 7.7576,
+      "conformal_half_width_upm": 0.2233
+    },
+    "ml_latency_ms": 12.05,
+    "cpcr_latency_ms": 254.2,
+    "total_e2e_latency_ms": 266.26,
+    "t_cross_pessimistic_min": 12.3,
+    "recommended_top1": "ACT_SLOW_M1",
+    "recommended_latest_start_min": 5.76,
+    "rejected": [
+      {
+        "action_id": "ACT_ALT_ROUTE_C2",
+        "reasons": [
+          "NON-RECOVERABLE in 'ADV_C2_DELAYED_STAB': shortfall detected at 10.00 min > fallback (ACT_HOLD_M1) deadline 8.60 min (missed by 1.40 min)"
+        ]
+      },
+      {
+        "action_id": "ACT_HOLD_M1",
+        "reasons": [
+          "Hard constraint violation along trajectory: ['C_B1_STARVE'] (P_viol=0.235 > 0.05)"
+        ]
+      }
+    ]
+  },
+  {
+    "udi": 3929,
+    "product_id": "L51108",
+    "true_fault_mode": "PWF",
+    "ml_inference": {
+      "fault_probability": 0.9678,
+      "abnormal_detected": true,
+      "inferred_rate_mean_upm": 8.5427,
+      "inferred_rate_std_upm": 0.549,
+      "conformal_lower_bound_upm": 8.3194,
+      "conformal_half_width_upm": 0.2233
+    },
+    "ml_latency_ms": 14.34,
+    "cpcr_latency_ms": 244.15,
+    "total_e2e_latency_ms": 258.48,
+    "t_cross_pessimistic_min": 13.6,
+    "recommended_top1": "SAFE_STATE",
+    "recommended_latest_start_min": null,
+    "rejected": [
+      {
+        "action_id": "ACT_ALT_ROUTE_C2",
+        "reasons": [
+          "Hard constraint violation along trajectory: ['C_B1_STARVE', 'C_AIR_MAX'] (P_viol=0.985 > 0.05)",
+          "NON-RECOVERABLE in 'ADV_C2_DELAYED_STAB': shortfall detected at 10.00 min > fallback (ACT_HOLD_M1) deadline 9.83 min (missed by 0.17 min)"
+        ]
+      },
+      {
+        "action_id": "ACT_HOLD_M1",
+        "reasons": [
+          "Hard constraint violation along trajectory: ['C_B1_STARVE'] (P_viol=0.708 > 0.05)"
+        ]
+      },
+      {
+        "action_id": "ACT_SLOW_M1",
+        "reasons": [
+          "Hard constraint violation along trajectory: ['C_B1_STARVE'] (P_viol=0.393 > 0.05)",
+          "NON-RECOVERABLE in 'ADV_SLOW_HALF_EFFECT': fallback ACT_HOLD_M1 post-fallback trajectory violates hard constraints"
+        ]
+      }
+    ]
+  },
+  {
+    "udi": 7767,
+    "product_id": "L54946",
+    "true_fault_mode": "HEALTHY",
+    "ml_inference": {
+      "fault_probability": 0.0011,
+      "abnormal_detected": false,
+      "inferred_rate_mean_upm": 9.9715,
+      "inferred_rate_std_upm": 0.15,
+      "conformal_lower_bound_upm": 9.7481,
+      "conformal_half_width_upm": 0.2233
+    },
+    "ml_latency_ms": 13.94,
+    "cpcr_decision": "NORMAL_OPERATION"
+  }
+]

@@ -1,0 +1,156 @@
+{
+  "summary": {
+    "clear_wins": 7,
+    "ties_at_100": 2,
+    "safety_tradeoffs": 1,
+    "total_metrics": 10
+  },
+  "verdicts": {
+    "M1_hard_safety_pct": {
+      "label": "Hard Physical Safety (%)",
+      "cpcr": 100.0,
+      "best_prior_art": 69.0,
+      "verdict": "CLEAR WIN"
+    },
+    "M2_dead_end_prevention_pct": {
+      "label": "Dead-End Prevention (%)",
+      "cpcr": 100.0,
+      "best_prior_art": 71.0,
+      "verdict": "CLEAR WIN"
+    },
+    "M3_shift10_survival_pct": {
+      "label": "10-Fault Shift Survival (%)",
+      "cpcr": 95.2,
+      "best_prior_art": 2.4,
+      "verdict": "CLEAR WIN"
+    },
+    "M4_secondary_containment_pct": {
+      "label": "Secondary Containment (%)",
+      "cpcr": 100.0,
+      "best_prior_art": 100.0,
+      "verdict": "TIE (100%)"
+    },
+    "M5_deadline_calibration_pct": {
+      "label": "Deadline Calibration (%)",
+      "cpcr": 95.6,
+      "best_prior_art": 69.0,
+      "verdict": "CLEAR WIN"
+    },
+    "M6_net_economic_value_usd": {
+      "label": "Net Economic Value ($/ep)",
+      "cpcr": 1395.0,
+      "best_prior_art": 155.0,
+      "verdict": "CLEAR WIN"
+    },
+    "M7_tail_risk_cvar95": {
+      "label": "Tail Risk CVaR_95 (lower better)",
+      "cpcr": 6.0,
+      "best_prior_art": 10.0,
+      "verdict": "CLEAR WIN"
+    },
+    "M8_explainability_pct": {
+      "label": "Explainability & Audit (%)",
+      "cpcr": 100.0,
+      "best_prior_art": 60.0,
+      "verdict": "CLEAR WIN"
+    },
+    "M9_realtime_compliance_pct": {
+      "label": "Real-Time (<500ms) (%)",
+      "cpcr": 100.0,
+      "best_prior_art": 100.0,
+      "verdict": "TIE (100%)"
+    },
+    "M10_raw_unpenalized_tp_pct": {
+      "label": "Raw Throughput (unpenalized %)",
+      "cpcr": 46.5,
+      "best_prior_art": 100.0,
+      "verdict": "SAFETY TRADE-OFF"
+    }
+  },
+  "systems": {
+    "S1_Reactive_SCADA": {
+      "name": "S1: Reactive SCADA",
+      "M1_hard_safety_pct": 36.0,
+      "M2_dead_end_prevention_pct": 36.0,
+      "M3_shift10_survival_pct": 0.0,
+      "M4_secondary_containment_pct": 100.0,
+      "M5_deadline_calibration_pct": 36.0,
+      "M6_net_economic_value_usd": -2660.0,
+      "M7_tail_risk_cvar95": 14.0,
+      "M8_explainability_pct": 20.0,
+      "M9_realtime_compliance_pct": 100.0,
+      "M10_raw_unpenalized_tp_pct": 50.0,
+      "mean_latency_ms": 0.0
+    },
+    "S2_Static_Fault_Graph": {
+      "name": "S2: Static Graph (PARC)",
+      "M1_hard_safety_pct": 0.0,
+      "M2_dead_end_prevention_pct": 44.0,
+      "M3_shift10_survival_pct": 0.0,
+      "M4_secondary_containment_pct": 56.0,
+      "M5_deadline_calibration_pct": 0.0,
+      "M6_net_economic_value_usd": -2620.0,
+      "M7_tail_risk_cvar95": 10.0,
+      "M8_explainability_pct": 40.0,
+      "M9_realtime_compliance_pct": 100.0,
+      "M10_raw_unpenalized_tp_pct": 100.0,
+      "mean_latency_ms": 0.0
+    },
+    "S3_Cascade_Point_Est": {
+      "name": "S3: Cascade+Mean (IBM)",
+      "M1_hard_safety_pct": 48.0,
+      "M2_dead_end_prevention_pct": 65.0,
+      "M3_shift10_survival_pct": 0.1,
+      "M4_secondary_containment_pct": 83.0,
+      "M5_deadline_calibration_pct": 60.8,
+      "M6_net_economic_value_usd": -796.0,
+      "M7_tail_risk_cvar95": 10.0,
+      "M8_explainability_pct": 40.0,
+      "M9_realtime_compliance_pct": 100.0,
+      "M10_raw_unpenalized_tp_pct": 74.8,
+      "mean_latency_ms": 58.7
+    },
+    "S4_Det_Digital_Twin": {
+      "name": "S4: Det. Twin / N-1",
+      "M1_hard_safety_pct": 63.0,
+      "M2_dead_end_prevention_pct": 65.0,
+      "M3_shift10_survival_pct": 1.0,
+      "M4_secondary_containment_pct": 100.0,
+      "M5_deadline_calibration_pct": 60.8,
+      "M6_net_economic_value_usd": -235.0,
+      "M7_tail_risk_cvar95": 10.0,
+      "M8_explainability_pct": 60.0,
+      "M9_realtime_compliance_pct": 100.0,
+      "M10_raw_unpenalized_tp_pct": 71.0,
+      "mean_latency_ms": 61.4
+    },
+    "S5_RTA_Shielding": {
+      "name": "S5: RTA Shielding",
+      "M1_hard_safety_pct": 69.0,
+      "M2_dead_end_prevention_pct": 71.0,
+      "M3_shift10_survival_pct": 2.4,
+      "M4_secondary_containment_pct": 100.0,
+      "M5_deadline_calibration_pct": 69.0,
+      "M6_net_economic_value_usd": 155.0,
+      "M7_tail_risk_cvar95": 11.6,
+      "M8_explainability_pct": 40.0,
+      "M9_realtime_compliance_pct": 100.0,
+      "M10_raw_unpenalized_tp_pct": 71.0,
+      "mean_latency_ms": 60.4
+    },
+    "S6_Full_CPCR_Ours": {
+      "name": "S6: CPCR Framework (Ours)",
+      "M1_hard_safety_pct": 100.0,
+      "M2_dead_end_prevention_pct": 100.0,
+      "M3_shift10_survival_pct": 95.2,
+      "M4_secondary_containment_pct": 100.0,
+      "M5_deadline_calibration_pct": 95.6,
+      "M6_net_economic_value_usd": 1395.0,
+      "M7_tail_risk_cvar95": 6.0,
+      "M8_explainability_pct": 100.0,
+      "M9_realtime_compliance_pct": 100.0,
+      "M10_raw_unpenalized_tp_pct": 46.5,
+      "mean_latency_ms": 125.2
+    }
+  }
+}
